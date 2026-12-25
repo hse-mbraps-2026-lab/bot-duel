@@ -9,3 +9,4 @@
 | Имя и фамилия | GitHub | Подсистема |
 | --- | --- | --- |
 | Эдуард Почуев | [@FRidere](https://github.com/FRidere) | Воркер-исполнитель дуэлей |
+| Дьяконов Григорий | [@GregDiakonov](https://github.com/GregDiakonov) | Приём и оркестрация матчей |
