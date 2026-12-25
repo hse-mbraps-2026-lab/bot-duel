@@ -11,3 +11,4 @@
 | Эдуард Почуев | [@FRidere](https://github.com/FRidere) | Воркер-исполнитель дуэлей |
 | Дьяконов Григорий | [@GregDiakonov](https://github.com/GregDiakonov) | Приём и оркестрация матчей |
 | Энгель Данила | [@aaaengel](https://github.com/aaaengel) | Подсистема надёжной доставки задач и восстановления после сбоев |
+| Полушин Артём | [@ArtemPolushin](https://github.com/ArtemPolushin) | Игровое ядро и контракт ботов |
